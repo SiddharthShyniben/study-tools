@@ -1,0 +1,96 @@
+[
+    {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "Organic Chemistry - OP Tandon",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Introduction to Organic Chemistry",
+                    "mappedTo": "General Organic Chemistry",
+                    "questions": {
+                        "Questions": "EASY 3(i-z),4-10,11(i-p),12(a-i),13(a-j),14(a-e),15(a-d),16(a-d),17(a-x)",
+                        "Objective Questions": "EASY 1-135",
+                        "Assertion Reason Type Questions": "EASY 1-10",
+                        "Brain Storming Problems": "INTERMEDIATE 1-35",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-4"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Molecular Analysis of Organic Compounds",
+                    "mappedTo": "Purification and Characterisation of Organic Compounds",
+                    "questions": {
+                        "Questions": "EASY 1(a-z),2(a-z),3(a-g),4,5(a-j),6(a-o)",
+                        "Numerical Problems for Practice": "EASY 1-10",
+                        "Objective Questions": "EASY 1-58",
+                        "Assertion Reason Type Questions": "EASY 1-12",
+                        "Brain Storming Problems": "INTERMEDIATE 1-10",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Classification and Nomenclature of Organic Compounds",
+                    "mappedTo": "General Organic Chemistry",
+                    "questions": {
+                        "Questions": "EASY 1-50,51(a-c),52-54,55(a-e),56(a-l),57(a-p),58(a-h),59(a-j),60(a-h),61(a-l),62(a-h),63(a-j),64(a-j),65(a-z),66(a-z),67-72",
+                        "Objective Questions": "EASY 1-96",
+                        "Assertion Reason Type Questions": "EASY 1-7",
+                        "Brain Storming Problems": "INTERMEDIATE 1-60",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Isomerism",
+                    "mappedTo": "General Organic Chemistry",
+                    "questions": {
+                        "Questions": "EASY 1(a-z),2(a-t),3(a-z),4(a-b),5(a-j),6(a-h),7(a-f),8(a-h),9(a-g),10(a-j),11(a-r),12(a-e),13(a-o),14(a-j),15(a-n),16(a-b),17(a-b),18(a-b),19,20(a-b),12-30",
+                        "Objective Questions": "EASY 1-132",
+                        "Assertion Reason Type Questions": "EASY 1-15",
+                        "Brain Storming Problems": "INTERMEDIATE 1-60",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-4"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Mechanism of Organic Reactions",
+                    "mappedTo": "General Organic Chemistry",
+                    "questions": {
+                        "Questions": "EASY 1(a-z),2(a-z),3,4(a-v),5(a-d),6(a-h),7(a-n),8(a-e),9(a-h),10(a-g),11(a-l),12(a-i),13(a-o),14(a-f),15(a-i),16(a-g),17-18",
+                        "Objective Questions": "EASY 1-219",
+                        "Assertion Reason Type Questions": "EASY 1-14",
+                        "Brain Storming Problems": "INTERMEDIATE 1-38",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Saturated Aliphatic Hydrocarbons",
+                    "mappedTo": "Hydrocarbons",
+                    "questions": {
+                        "Questions": "EASY 1(a-z),2(a-z),3(a-b),4(a-i),5(a-h),6(a-n),7(a-h),8(a-j),9(a-l),10(a-c),11(a-g),12(a-h)",
+                        "Problems Based On Stucture And Properties": "EASY 1-20",
+                        "Objective Questions": "EASY 1-125",
+                        "Assertion Reason Type Questions": "EASY 1-7",
+                        "Brain Storming Problems": "INTERMEDIATE 1-30",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Unsaturated Hydrocarbons",
+                    "mappedTo": "Hydrocarbons",
+                    "questions": {
+                        "Questions": "EASY 1(a-z),2(a-z),3(a-z),4(a-b),5(a-z),6(a-f),7(a-j),8(a-h),9(a-c),10-11,12(a-b),13(a-k),14(a-f),",
+                        "Problems Based On Stucture And Properties": "EASY 1-20",
+                        "Objective Questions": "EASY 1-125",
+                        "Assertion Reason Type Questions": "EASY 1-7",
+                        "Brain Storming Problems": "INTERMEDIATE 1-30",
+                        "Linked Comprehension Type Questions": "INTERMEDIATE 1-3"
+                    }
+                }
+            ]
+        }
+]

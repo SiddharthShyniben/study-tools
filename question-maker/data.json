@@ -1,0 +1,2968 @@
+{
+    "books": [
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "HC Verma - Concepts of Physics Vol 1",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Introduction to Physics",
+                    "mappedTo": "Units, Measurements and Errors",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-7",
+                        "Objective I": "EASY 1-6",
+                        "Objective II": "INTERMEDIATE 1-3",
+                        "Exercises": "INTERMEDIATE 1-19"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Physics and Mathematics",
+                    "mappedTo": "Units, Measurements and Errors",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-14",
+                        "Objective I": "EASY 1-6",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-35"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Rest and Motion: Kinematics",
+                    "mappedTo": "Kinematics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-14",
+                        "Objective I": "EASY 1-13",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-52"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "The Forces",
+                    "mappedTo": "Laws of Motion",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-4",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-12"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Newton's Laws of Motion",
+                    "mappedTo": "Laws of Motion",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-17",
+                        "Objective I": "EASY 1-14",
+                        "Objective II": "INTERMEDIATE 1-9",
+                        "Exercises": "INTERMEDIATE 1-42"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Friction",
+                    "mappedTo": "Laws of Motion",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-11",
+                        "Objective I": "EASY 1-10",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-31"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Circular Motion",
+                    "mappedTo": "Laws of Motion",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-16",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-30"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Work and Energy",
+                    "mappedTo": "Work, Energy and Power",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-17",
+                        "Objective I": "EASY 1-10",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-64"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Centre of Mass, Linear Momentum, Collision",
+                    "mappedTo": "Rotational Motion",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-25",
+                        "Objective I": "EASY 1-19",
+                        "Objective II": "INTERMEDIATE 1-11",
+                        "Exercises": "INTERMEDIATE 1-64"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Rotational Mechanics",
+                    "mappedTo": "Rotational Motion",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-22",
+                        "Objective I": "EASY 1-26",
+                        "Objective II": "INTERMEDIATE 1-15",
+                        "Exercises": "INTERMEDIATE 1-86"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Gravitation",
+                    "mappedTo": "Gravitation",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-19",
+                        "Objective I": "EASY 1-17",
+                        "Objective II": "INTERMEDIATE 1-6",
+                        "Exercises": "INTERMEDIATE 1-39"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Simple Harmonic Motion",
+                    "mappedTo": "Oscillations",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-16",
+                        "Objective I": "EASY 1-21",
+                        "Objective II": "INTERMEDIATE 1-16",
+                        "Exercises": "INTERMEDIATE 1-58"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Fluid Mechanics",
+                    "mappedTo": "Mechanical Properties of Fluids",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-16",
+                        "Objective I": "EASY 1-22",
+                        "Objective II": "INTERMEDIATE 1-8",
+                        "Exercises": "INTERMEDIATE 1-35"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Some Mechanical Properties of Matter",
+                    "mappedTo": "Mechanical Properties of Solids",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-19",
+                        "Objective I": "EASY 1-29",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-32"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Wave Motion and Waves on a String",
+                    "mappedTo": "Waves",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-8",
+                        "Objective I": "EASY 1-22",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-57"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Sound Waves",
+                    "mappedTo": "Waves",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-8",
+                        "Objective I": "EASY 1-26",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-89"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Light Waves",
+                    "mappedTo": "Wave Optics and Electromagnetic Waves",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-11",
+                        "Objective I": "EASY 1-17",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-41"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Geometrical Optics",
+                    "mappedTo": "Ray Optics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-19",
+                        "Objective I": "EASY 1-18",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-79"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Optical Instruments",
+                    "mappedTo": "Ray Optics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-12",
+                        "Objective I": "EASY 1-11",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-24"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Dispersion and Spectra",
+                    "mappedTo": "Ray Optics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-6",
+                        "Objective I": "EASY 1-5",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-11"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Speed of Light",
+                    "mappedTo": "Ray Optics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-5",
+                        "Objective I": "EASY 1-3",
+                        "Objective II": "INTERMEDIATE 1-3",
+                        "Exercises": "INTERMEDIATE 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Photometry",
+                    "mappedTo": "Ray Optics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-7",
+                        "Objective I": "EASY 1-11",
+                        "Objective II": "INTERMEDIATE 1-4",
+                        "Exercises": "INTERMEDIATE 1-16"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "HC Verma - Concepts of Physics Vol 2",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Heat and Temperature",
+                    "mappedTo": "Thermal Physics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-13",
+                        "Objective I": "EASY 1-11",
+                        "Objective II": "INTERMEDIATE 1-6",
+                        "Exercises": "INTERMEDIATE 1-34"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Kinetic Theory of Gases",
+                    "mappedTo": "Kinetic Theory of Gases",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-14",
+                        "Objective I": "EASY 1-17",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-62"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Calorimetry",
+                    "mappedTo": "Thermal Physics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-7",
+                        "Objective II": "INTERMEDIATE 1-6",
+                        "Exercises": "INTERMEDIATE 1-18"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Laws of Thermodynamics",
+                    "mappedTo": "Thermal Physics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-15",
+                        "Objective I": "EASY 1-9",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-22"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Specific Heat Capacities of Gases",
+                    "mappedTo": "Kinetic Theory of Gases",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-13",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-35"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Heat Transfer",
+                    "mappedTo": "Thermal Physics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-11",
+                        "Objective I": "EASY 1-10",
+                        "Objective II": "INTERMEDIATE 1-6",
+                        "Exercises": "INTERMEDIATE 1-55"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electric Field and Potential",
+                    "mappedTo": "Electrostatics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-14",
+                        "Objective I": "EASY 1-9",
+                        "Objective II": "INTERMEDIATE 1-8",
+                        "Exercises": "INTERMEDIATE 1-75"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Gauss' Law",
+                    "mappedTo": "Electrostatics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-7",
+                        "Objective I": "EASY 1-3",
+                        "Objective II": "INTERMEDIATE 1-8",
+                        "Exercises": "INTERMEDIATE 1-24"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Capacitors",
+                    "mappedTo": "Electrostatics",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-7",
+                        "Objective I": "EASY 1-12",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-68"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electric Current in Conductors",
+                    "mappedTo": "Current Electricity",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-17",
+                        "Objective I": "EASY 1-16",
+                        "Objective II": "INTERMEDIATE 1-9",
+                        "Exercises": "INTERMEDIATE 1-84"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Thermal and Chemical Effects of Electric Current",
+                    "mappedTo": "Current Electricity",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-9",
+                        "Objective I": "EASY 1-8",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-24"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Magnetic Field",
+                    "mappedTo": "Magnetism and Moving Charges",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-10",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-61"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Magnetic Field due to a Current",
+                    "mappedTo": "Magnetism and Moving Charges",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-12",
+                        "Objective I": "EASY 1-12",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-61"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Permanent Magnets",
+                    "mappedTo": "Magnetism and Moving Charges",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-13",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-25"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Magnetic Properties of Matter",
+                    "mappedTo": "Magnetism and Moving Charges",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-9",
+                        "Objective I": "EASY 1-7",
+                        "Objective II": "INTERMEDIATE 1-6",
+                        "Exercises": "INTERMEDIATE 1-9"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electromagnetic Induction",
+                    "mappedTo": "Electromagnetic Induction and Alternating Currents",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-13",
+                        "Objective I": "EASY 1-12",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-98"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Alternating Current",
+                    "mappedTo": "Electromagnetic Induction and Alternating Currents",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-14",
+                        "Objective I": "EASY 1-11",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-19"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electromagnetic Waves",
+                    "mappedTo": "Wave Optics and Electromagnetic Waves",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-7",
+                        "Objective I": "EASY 1-9",
+                        "Objective II": "INTERMEDIATE 1-5",
+                        "Exercises": "INTERMEDIATE 1-9"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electric Current Through Gases",
+                    "mappedTo": "Current Electricity",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-9",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-23"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Photoelectric Effect and Wave-Particle Duality",
+                    "mappedTo": "Dual Nature of Matter and Radiation",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-13",
+                        "Objective I": "EASY 1-14",
+                        "Objective II": "INTERMEDIATE 1-7",
+                        "Exercises": "INTERMEDIATE 1-35"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Bohr's Model and Physics of the Atom",
+                    "mappedTo": "Atoms and Nuclei",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-13",
+                        "Objective II": "INTERMEDIATE 1-6",
+                        "Exercises": "INTERMEDIATE 1-46"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "X-rays",
+                    "mappedTo": "Atoms and Nuclei",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-10",
+                        "Objective I": "EASY 1-14",
+                        "Objective II": "INTERMEDIATE 1-8",
+                        "Exercises": "INTERMEDIATE 1-27"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Semiconductors and Semiconductor Devices",
+                    "mappedTo": "Electronic Devices",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-11",
+                        "Objective I": "EASY 1-15",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-34"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "The Nucleus",
+                    "mappedTo": "Atoms and Nuclei",
+                    "questions": {
+                        "Questions for Short Answer": "EASY 1-12",
+                        "Objective I": "EASY 1-19",
+                        "Objective II": "INTERMEDIATE 1-10",
+                        "Exercises": "INTERMEDIATE 1-53"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 11.1",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Units and Measurements",
+                    "mappedTo": "Units, Measurements and Errors",
+                    "questions": {
+                        "Objective Exercise": "EASY 1-20",
+                        "Subjective Exercise": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-12",
+                        "JEE Advanced": "HARD 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Basic Mathematics",
+                    "mappedTo": "Units, Measurements and Errors",
+                    "questions": {
+                        "Objective Exercise": "EASY 1-45",
+                        "Subjective Exercise": "INTERMEDIATE 1-15",
+                        "JEE Mains": "INTERMEDIATE 1-19",
+                        "JEE Advanced": "HARD 1-2"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Motion in a Straight Line",
+                    "mappedTo": "Kinematics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-61",
+                        "Objective Exercise II": "EASY 1-25",
+                        "Subjective Exercise I": "INTERMEDIATE 1-30",
+                        "Subjective Exercise II": "INTERMEDIATE 1-8",
+                        "JEE Mains": "INTERMEDIATE 1-25",
+                        "JEE Advanced": "HARD 1-2"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Motion in a Plane",
+                    "mappedTo": "Kinematics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-53",
+                        "Objective Exercise II": "EASY 1-31",
+                        "Subjective Exercise I": "INTERMEDIATE 1-25",
+                        "Subjective Exercise II": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-25",
+                        "JEE Advanced": "HARD 1-7"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Laws of Motion",
+                    "mappedTo": "Laws of Motion",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-60",
+                        "Objective Exercise II": "EASY 1-34",
+                        "Subjective Exercise I": "INTERMEDIATE 1-30",
+                        "Subjective Exercise II": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-40",
+                        "JEE Advanced": "HARD 1-8"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Circular Motion",
+                    "mappedTo": "Laws of Motion",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-30",
+                        "Objective Exercise II": "EASY 1-18",
+                        "Subjective Exercise I": "INTERMEDIATE 1-20",
+                        "Subjective Exercise II": "INTERMEDIATE 1-6",
+                        "JEE Mains": "INTERMEDIATE 1-19",
+                        "JEE Advanced": "HARD 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Work, Energy and Power",
+                    "mappedTo": "Work, Energy and Power",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-62",
+                        "Objective Exercise II": "EASY 1-25",
+                        "Subjective Exercise I": "INTERMEDIATE 1-35",
+                        "Subjective Exercise II": "INTERMEDIATE 1-9",
+                        "JEE Mains": "INTERMEDIATE 1-27",
+                        "JEE Advanced": "HARD 1-8"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 11.2",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Center of Mass and Collision",
+                    "mappedTo": "Rotational Motion",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-61",
+                        "Objective Exercise II": "EASY 1-32",
+                        "Subjective Exercise I": "INTERMEDIATE 1-28",
+                        "Subjective Exercise II": "INTERMEDIATE 1-11",
+                        "JEE Mains": "INTERMEDIATE 1-28",
+                        "JEE Advanced": "HARD 1-9"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Rotational Motion",
+                    "mappedTo": "Rotational Motion",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-74",
+                        "Objective Exercise II": "EASY 1-43",
+                        "Subjective Exercise I": "INTERMEDIATE 1-40",
+                        "Subjective Exercise II": "INTERMEDIATE 1-16",
+                        "JEE Mains": "INTERMEDIATE 1-35",
+                        "JEE Advanced": "HARD 1-27"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 11.3",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Mechanical Properties of Solids",
+                    "mappedTo": "Mechanical Properties of Solids",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-40",
+                        "Objective Exercise II": "EASY 1-14",
+                        "Subjective Exercise I": "INTERMEDIATE 1-20",
+                        "Subjective Exercise II": "INTERMEDIATE 1-6",
+                        "JEE Mains": "INTERMEDIATE 1-20",
+                        "JEE Advanced": "HARD 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Heat Transfer",
+                    "mappedTo": "Thermal Physics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-38",
+                        "Objective Exercise II": "EASY 1-14",
+                        "Subjective Exercise I": "INTERMEDIATE 1-15",
+                        "Subjective Exercise II": "INTERMEDIATE 1-5",
+                        "JEE Mains": "INTERMEDIATE 1-13",
+                        "JEE Advanced": "HARD 1-10"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Kinetic Theory of Gases",
+                    "mappedTo": "Kinetic Theory of Gases",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-52",
+                        "Objective Exercise II": "EASY 1-24",
+                        "Subjective Exercise I": "INTERMEDIATE 1-29",
+                        "Subjective Exercise II": "INTERMEDIATE 1-5",
+                        "JEE Mains": "INTERMEDIATE 1-27",
+                        "JEE Advanced": "HARD 1-8"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Mechanical Properties of Fluids",
+                    "mappedTo": "Mechanical Properties of Fluids",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-55",
+                        "Objective Exercise II": "EASY 1-26",
+                        "Subjective Exercise I": "INTERMEDIATE 1-30",
+                        "Subjective Exercise II": "INTERMEDIATE 1-17",
+                        "JEE Mains": "INTERMEDIATE 1-48",
+                        "JEE Advanced": "HARD 1-16"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 11.4",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Gravitation",
+                    "mappedTo": "Gravitation",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-19",
+                        "Objective Exercise II": "EASY 1-11",
+                        "Subjective Exercise I": "INTERMEDIATE 1-9",
+                        "Subjective Exercise II": "INTERMEDIATE 1-7",
+                        "JEE Mains": "INTERMEDIATE 1-14",
+                        "JEE Advanced": "HARD 1-10"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Oscillations",
+                    "mappedTo": "Oscillations",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-40",
+                        "Objective Exercise II": "EASY 1-20",
+                        "Subjective Exercise I": "INTERMEDIATE 1-22",
+                        "Subjective Exercise II": "INTERMEDIATE 1-6",
+                        "JEE Mains": "INTERMEDIATE 1-15",
+                        "JEE Advanced": "HARD 1-6"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Waves on String Structure",
+                    "mappedTo": "Waves",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-32",
+                        "Objective Exercise II": "EASY 1-17",
+                        "Subjective Exercise I": "INTERMEDIATE 1-12",
+                        "Subjective Exercise II": "INTERMEDIATE 1-5",
+                        "JEE Mains": "INTERMEDIATE 1-22",
+                        "JEE Advanced": "HARD 1-4"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Sound Wave",
+                    "mappedTo": "Waves",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-34",
+                        "Objective Exercise II": "EASY 1-15",
+                        "Subjective Exercise I": "INTERMEDIATE 1-16",
+                        "Subjective Exercise II": "INTERMEDIATE 1-4",
+                        "JEE Mains": "INTERMEDIATE 1-36",
+                        "JEE Advanced": "HARD 1-5"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 12.1",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Electrostatics",
+                    "mappedTo": "Electrostatics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-82",
+                        "Objective Exercise II": "EASY 1-33",
+                        "Subjective Exercise I": "INTERMEDIATE 1-33",
+                        "Subjective Exercise II": "INTERMEDIATE 1-14",
+                        "JEE Mains": "INTERMEDIATE 1-38",
+                        "JEE Advanced": "HARD 1-25"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Capacitance",
+                    "mappedTo": "Electrostatics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-40",
+                        "Objective Exercise II": "EASY 1-16",
+                        "Subjective Exercise I": "INTERMEDIATE 1-15",
+                        "Subjective Exercise II": "INTERMEDIATE 1-6",
+                        "JEE Mains": "INTERMEDIATE 1-27",
+                        "JEE Advanced": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Current Electricity",
+                    "mappedTo": "Current Electricity",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-51",
+                        "Objective Exercise II": "EASY 1-15",
+                        "Subjective Exercise I": "INTERMEDIATE 1-27",
+                        "Subjective Exercise II": "INTERMEDIATE 1-7",
+                        "JEE Mains": "INTERMEDIATE 1-27",
+                        "JEE Advanced": "HARD 1-14"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 12.2",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Magnetic Effects of Current and Magnetism",
+                    "mappedTo": "Magnetism and Moving Charges",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-56",
+                        "Objective Exercise II": "EASY 1-21",
+                        "Subjective Exercise I": "INTERMEDIATE 1-26",
+                        "Subjective Exercise II": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-30",
+                        "JEE Advanced": "HARD 1-22"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electromagnetic Induction and Alternating Current",
+                    "mappedTo": "Electromagnetic Induction and Alternating Currents",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-71",
+                        "Objective Exercise II": "EASY 1-30",
+                        "Subjective Exercise I": "INTERMEDIATE 1-35",
+                        "Subjective Exercise II": "INTERMEDIATE 1-11",
+                        "JEE Mains": "INTERMEDIATE 1-32",
+                        "JEE Advanced": "HARD 1-18"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Physics",
+            "name": "Unacademy Physics 12.3",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Ray Optics and Optical Instruments",
+                    "mappedTo": "Ray Optics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-77",
+                        "Objective Exercise II": "EASY 1-27",
+                        "Subjective Exercise I": "INTERMEDIATE 1-40",
+                        "Subjective Exercise II": "INTERMEDIATE 1-11",
+                        "JEE Mains": "INTERMEDIATE 1-39",
+                        "JEE Advanced": "HARD 1-22"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Wave Optics and Electromagnetic Waves",
+                    "mappedTo": "Wave Optics and Electromagnetic Waves",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-40",
+                        "Objective Exercise II": "EASY 1-14",
+                        "Subjective Exercise I": "INTERMEDIATE 1-17",
+                        "Subjective Exercise II": "INTERMEDIATE 1-6",
+                        "JEE Mains": "INTERMEDIATE 1-24",
+                        "JEE Advanced": "HARD 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Atomic Physics",
+                    "mappedTo": "Atoms and Nuclei",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-40",
+                        "Objective Exercise II": "EASY 1-18",
+                        "Subjective Exercise I": "INTERMEDIATE 1-18",
+                        "Subjective Exercise II": "INTERMEDIATE 1-6",
+                        "JEE Mains": "INTERMEDIATE 1-24",
+                        "JEE Advanced": "HARD 1-9"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Nuclear Physics",
+                    "mappedTo": "Atoms and Nuclei",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-25",
+                        "Objective Exercise II": "EASY 1-12",
+                        "Subjective Exercise I": "INTERMEDIATE 1-14",
+                        "Subjective Exercise II": "INTERMEDIATE 1-5",
+                        "JEE Mains": "INTERMEDIATE 1-17",
+                        "JEE Advanced": "HARD 1-9"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Semiconductor",
+                    "mappedTo": "Electronic Devices",
+                    "questions": {
+                        "Objective Exercise": "EASY 1-34",
+                        "Subjective Exercise": "INTERMEDIATE 1-8",
+                        "JEE Mains": "INTERMEDIATE 1-35"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Experimental Physics",
+                    "mappedTo": "Experimental Skills",
+                    "questions": {
+                        "Objective Exercise": "EASY 1-30",
+                        "Subjective Exercise": "INTERMEDIATE 1-14",
+                        "JEE Mains": "INTERMEDIATE 1-18",
+                        "JEE Advanced": "HARD 1-7"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "NCERT - Class XI Part 1",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Some Basic Concepts of Chemistry",
+                    "mappedTo": "Some Basic Concepts of Chemistry",
+                    "questions": {
+                        "Exercises": "EASY 1-36"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Structure of Atom",
+                    "mappedTo": "Atomic Structure",
+                    "questions": {
+                        "Exercises": "EASY 1-67"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Classification of Elements and Periodicity in Properties",
+                    "mappedTo": "Classification of Elements and Periodicity in Properties",
+                    "questions": {
+                        "Exercises": "EASY 1-40"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Chemical Bonding and Molecular Structure",
+                    "mappedTo": "Chemical Bonding and Molecular Structure",
+                    "questions": {
+                        "Exercises": "EASY 1-40"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "States of Matter",
+                    "mappedTo": "States of Matter: Gases and Liquids",
+                    "questions": {
+                        "Exercises": "EASY 1-23"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Thermodynamics",
+                    "mappedTo": "Chemical Thermodynamics",
+                    "questions": {
+                        "Exercises": "EASY 1-22"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Equilibrium",
+                    "mappedTo": "Equilibrium (Chemical and Ionic)",
+                    "questions": {
+                        "Exercises": "EASY 1-73"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "NCERT - Class XI Part 2",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Redox Reactions",
+                    "mappedTo": "Redox Reactions and Electrochemistry",
+                    "questions": {
+                        "Exercises": "EASY 1-30"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Hydrogen",
+                    "mappedTo": "Hydrogen and s-Block Elements",
+                    "questions": {
+                        "Exercises": "EASY 1-36"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "The s-block Elements",
+                    "mappedTo": "Hydrogen and s-Block Elements",
+                    "questions": {
+                        "Exercises": "EASY 1-32"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "The p-block Elements",
+                    "mappedTo": "p-Block Elements",
+                    "questions": {
+                        "Exercises": "EASY 1-38"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Organic Chemistry - Some Basic Principles and Techniques",
+                    "mappedTo": "General Organic Chemistry",
+                    "questions": {
+                        "Exercises": "EASY 1-40"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Hydrocarbons",
+                    "mappedTo": "Hydrocarbons",
+                    "questions": {
+                        "Exercises": "EASY 1-25"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Environmental Chemistry",
+                    "mappedTo": "Environmental Chemistry",
+                    "questions": {
+                        "Exercises": "EASY 1-20"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "NCERT - Class XII Part 1",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "The Solid State",
+                    "mappedTo": "Solid State",
+                    "questions": {
+                        "Exercises": "EASY 1-26"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Solutions",
+                    "mappedTo": "Solutions and Colligative Properties",
+                    "questions": {
+                        "Exercises": "EASY 1-41"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electrochemistry",
+                    "mappedTo": "Redox Reactions and Electrochemistry",
+                    "questions": {
+                        "Exercises": "EASY 1-18"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Chemical Kinetics",
+                    "mappedTo": "Chemical Kinetics",
+                    "questions": {
+                        "Exercises": "EASY 1-30"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Surface Chemistry",
+                    "mappedTo": "Surface Chemistry",
+                    "questions": {
+                        "Exercises": "EASY 1-27"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "General Principles and Processes of Isolation of Elements",
+                    "mappedTo": "Isolation of Metals",
+                    "questions": {
+                        "Exercises": "EASY 1-28"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "The p-block Elements",
+                    "mappedTo": "p-Block Elements",
+                    "questions": {
+                        "Exercises": "EASY 1-40"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "The d- and f-block Elements",
+                    "mappedTo": "d- and f-Block Elements",
+                    "questions": {
+                        "Exercises": "EASY 1-38"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Coordination Compounds",
+                    "mappedTo": "Coordination Compounds",
+                    "questions": {
+                        "Exercises": "EASY 1-32"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "NCERT - Class XII Part 2",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Haloalkanes and Haloarenes",
+                    "mappedTo": "Halogen Compounds",
+                    "questions": {
+                        "Exercises": "EASY 1-22"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Alcohols, Phenols and Ethers",
+                    "mappedTo": "Alcohols, Phenols and Ethers",
+                    "questions": {
+                        "Exercises": "EASY 1-33"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Aldehydes, Ketones and Carboxylic Acids",
+                    "mappedTo": "Aldehydes, Ketones and Carboxylic Acids",
+                    "questions": {
+                        "Exercises": "EASY 1-20"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Amines",
+                    "mappedTo": "Organic Compounds Containing Nitrogen",
+                    "questions": {
+                        "Exercises": "EASY 1-14"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Biomolecules",
+                    "mappedTo": "Biomolecules",
+                    "questions": {
+                        "Exercises": "EASY 1-25"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Polymers",
+                    "mappedTo": "Polymers",
+                    "questions": {
+                        "Exercises": "EASY 1-20"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Chemistry in Everyday Life",
+                    "mappedTo": "Chemistry in Everyday Life",
+                    "questions": {
+                        "Exercises": "EASY 1-27"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "N Avasthi - Problems in Physical Chemistry",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Stoichiometry",
+                    "mappedTo": "Some Basic Concepts of Chemistry",
+                    "questions": {
+                        "Level 1": "EASY 1-200",
+                        "Level 2": "INTERMEDIATE 1-35",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iv), 2(i-iv), 3(i-iii), 4(i-iv), 5(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-16",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-8",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-15",
+                        "Level 3/Subjective": "HARD 1-20"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Atomic Structure",
+                    "mappedTo": "Atomic Structure",
+                    "questions": {
+                        "Level 1": "EASY 1-175",
+                        "Level 2": "INTERMEDIATE 1-30",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iii), 2(i-iv), 3(i-ii), 4(i-ii), 5(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-22",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-15",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-12",
+                        "Level 3/Subjective": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Gaseous State",
+                    "mappedTo": "States of Matter: Gases and Liquids",
+                    "questions": {
+                        "Level 1": "EASY 1-175",
+                        "Level 2": "INTERMEDIATE 1-30",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iv), 2(i-iii), 3(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-20",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-7",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-16",
+                        "Level 3/Subjective": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Thermodynamics",
+                    "mappedTo": "Chemical Thermodynamics",
+                    "questions": {
+                        "Level 1": "EASY 1-150",
+                        "Level 2": "INTERMEDIATE 1-40",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-ii), 2(i-iv), 3(i-v), 4(i-iii), 5(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-25",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-15",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-18",
+                        "Level 3/Subjective": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Chemical Equilibrium",
+                    "mappedTo": "Equilibrium (Chemical and Ionic)",
+                    "questions": {
+                        "Level 1": "EASY 1-125",
+                        "Level 2": "INTERMEDIATE 1-25",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iii), 2(i-iv), 3(i-iii), 4(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-12",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-7",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-15",
+                        "Level 3/Subjective": "HARD 1-12"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Ionic Equilibrium",
+                    "mappedTo": "Equilibrium (Chemical and Ionic)",
+                    "questions": {
+                        "Level 1": "EASY 1-150",
+                        "Level 2": "INTERMEDIATE 1-35",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iv), 2(i-iv), 3(i-vi), 4(i-v)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-25",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-10",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-15",
+                        "Level 3/Subjective": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Chemical Kinetics and Nuclear Chemistry",
+                    "mappedTo": "Chemical Kinetics",
+                    "questions": {
+                        "Level 1": "EASY 1-150",
+                        "Level 2": "INTERMEDIATE 1-35",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iv), 2(i-iii), 3(i-ii), 4(i-iii), 5(i-ii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-17",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-7",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-20",
+                        "Level 3/Subjective": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Electrochemistry",
+                    "mappedTo": "Redox Reactions and Electrochemistry",
+                    "questions": {
+                        "Level 1": "EASY 1-150",
+                        "Level 2": "INTERMEDIATE 1-28",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iii), 2(i-iii), 3(i-ii), 4(i-iii), 5(i-ii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-25",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-7",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-15",
+                        "Level 3/Subjective": "HARD 1-9"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Dilute Solution",
+                    "mappedTo": "Solutions and Colligative Properties",
+                    "questions": {
+                        "Level 1": "EASY 1-125",
+                        "Level 2": "INTERMEDIATE 1-25",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iv), 2(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-15",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-5",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-20",
+                        "Level 3/Subjective": "HARD 1-10"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Solid State",
+                    "mappedTo": "Solid State",
+                    "questions": {
+                        "Level 1": "EASY 1-125",
+                        "Level 2": "INTERMEDIATE 1-32",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-ii), 2(i-iii), 3(i-iv), 4(i-iii), 5(i-iii), 6(i-ii), 7(i-iii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-20",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-11",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-12",
+                        "Level 3/Subjective": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Surface Chemistry",
+                    "mappedTo": "Surface Chemistry",
+                    "questions": {
+                        "Level 1": "EASY 1-80",
+                        "Level 2": "INTERMEDIATE 1-30",
+                        "Level 3/Passages": "INTERMEDIATE 1(i-iii), 2(i-iii), 3(i-iv), 4(i-ii)",
+                        "Level 3/One or More Correct": "INTERMEDIATE 1-25",
+                        "Level 3/Match the Column": "INTERMEDIATE 1-7",
+                        "Level 3/Assertion and Reason": "INTERMEDIATE 1-24",
+                        "Level 3/Subjective": "HARD 1-5"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "MS Chauhan - Elementary Problems in Organic Chemistry",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Organic Chemistry: Some Basic Principles and Techniques",
+                    "mappedTo": "General Organic Chemistry",
+                    "questions": {
+                        "[A] Functional Groups, Degree of Unsaturation and Double Bond Equivalent": "EASY 1-34",
+                        "[A] Hybridization and Bonding in Organic Molecules": "EASY 1-14",
+                        "[A] IUPAC Nomenclature of Alkanes": "EASY 1-15",
+                        "[A] IUPAC Nomenclature of Alkenes and Alkynes": "EASY 1-10",
+                        "[A] IUPAC Nomenclature of Alcohols/Aldehydes/Ketones/Acids": "EASY 1-12",
+                        "[A] IUPAC Nomenclature of Acid Halides/Esters/Nitriles/Amines/Amides/Anhydrides": "EASY 1-7",
+                        "[A] IUPAC Nomenclature of Polyfunctional Compounds": "EASY 1-7",
+                        "[A] IUPAC Nomenclature of Aromatic/Bicylic/Spiro Compounds": "EASY 1-7",
+                        "[B] Structural Isomerism": "EASY 1-39",
+                        "[B] Tautomerism and Applications of Tautomerism": "EASY 1-22",
+                        "[B] Conformational Analysis": "EASY 1-14",
+                        "[B] Geometrical Isomerism": "EASY 1-25",
+                        "[B] Optical Isomerism": "EASY 1-64",
+                        "[B] Miscellaneous Problems on Stereomers": "EASY 1-12",
+                        "[C] Inductive Effect and Applications": "EASY 1-15",
+                        "[C] Resonance": "EASY 1-103",
+                        "[C] Hyperconjugation": "EASY 1-29",
+                        "[C] Heat of Hydrogenation, Heat of Combustion and Bond Length": "EASY 1-18",
+                        "[C] Aromaticity": "EASY 1-37",
+                        "[C] Acidic and Basic Strength": "EASY 1-92",
+                        "[C] Electrophile and Nucleophile and Type of Reaction and Solvent": "EASY 1-19",
+                        "[C] Miscellaneous Problems": "EASY 1-10",
+                        "One or More Correct": "INTERMEDIATE 1-18",
+                        "Comprehension Based Problems": "EASY 1(i-iv), 2(i-iv), 3(i-ii), 4(i-iii), 5(i-ii)",
+                        "Mystery Category": "INTERMEDIATE 5-8",
+                        "Multi-Concept Subjective Problems": "INTERMEDIATE 1-44",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1-6, 7(i-xxi), 8(i-xviii), 9(i-xii), 10(i-x), 11-15, 16(i-xxiv), 17(i-xxi), 18(i-xiii), 19(i-xvii), 20(i-xiv), 21(i-xiv), 22(i-xv), 23(i-xv), 24(i-viii), 25(i-vii), 26(i-xix), 27(a-h), 28-29, 30(i-xiv), 31(i-viii), 32(i-x), 33(i-xii), 34(i-vii), 35(i-vi), 36(i-x), 37(i-vii), 38(i-x), 39(i-xviii), 40(i-xiv), 41(i-xiv), 42(i-xii), 43(i-xvii), 44(i-xiv), 45(i-ix), 46(i-x), 47(i-viii), 48(i-vii), 49(i-xv), 50(i-xvi), 51(i-xxii), 52(i-xi), 53(i-xv), 54(i-xii), 55(i-vi), 56(i-x), 57(i-xi), 58(i-x), 59(i-x), 60(i-ix), 61(i-viii), 62(i-ix)"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Hydrocarbons",
+                    "mappedTo": "Hydrocarbons",
+                    "questions": {
+                        "[A] Alkanes": "EASY 1-30",
+                        "[A] Alkenes": "EASY 1-62",
+                        "[A] Alkynes": "EASY 1-19",
+                        "[B] Aromatic Hydrocarbons: Preparation and Properties": "EASY 1-51",
+                        "One or More Correct": "INTERMEDIATE 1-10",
+                        "Comprehension Based Problems": "EASY 1(i-iii), 2(i-iii), 3(i-iii), 4(i-ii)",
+                        "Matching Type Problems": "EASY 1-7",
+                        "Multi-Concept Subjective Problems": "INTERMEDIATE 1-4",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1-2, 3(i-ix), 4(i-x), 5(i-xiv), 6(i-x), 7(i-xiii), 8(i-vii), 9(i-xii)"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Haloalkanes and Haloarenes",
+                    "mappedTo": "Halogen Compounds",
+                    "questions": {
+                        "[A] Bimolecular Nucleophilic Substitution Reactions": "EASY 1-51",
+                        "[A] Unimolecular Nucleophilic Substitution Reactions": "EASY 1-51",
+                        "[A] Neighbouring Group Participation and SNi": "EASY 1-7",
+                        "[A] Unimolecular Elimination Reactions": "EASY 1-60",
+                        "[A] Elimination Reactions/Hoffman Exhaustive Methylation and Elimination": "EASY 1-10",
+                        "[B] Haloarenes": "EASY 1-15",
+                        "One or More Correct": "INTERMEDIATE 1-16",
+                        "Comprehension Based Problems": "EASY 1(i-iii), 2(i-iii), 3(i-iii)",
+                        "Matching Type Problems": "EASY 3-12",
+                        "Multi-Concept Subjective Problems": "INTERMEDIATE 2(i-xv), 3(i-ix)",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1-2, 3(i-xii), 4(i-x), 5(i-x), 6, 7(i-xiii)"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Alcohols, Phenols and Ethers",
+                    "mappedTo": "Alcohols, Phenols and Ethers",
+                    "questions": {
+                        "[A] Alcohols": "EASY 1-69",
+                        "[B] Phenols": "EASY 1-16",
+                        "[C] Ethers": "EASY 1-28",
+                        "One or More Correct": "INTERMEDIATE 1-9",
+                        "Comprehension Based Problems": "EASY 1(i-iii), 2(i-iii), 3(i-iii), 4(i-iii), 5(i-iii), 6(i-iii)",
+                        "Matching Type Problems": "EASY 1-6",
+                        "Multi Concept Subjective Problems": "INTERMEDIATE 1-9",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1, 2(i-ix), 3(i-xv), 4-40, 41(i-v), 42(a-z), 43, 44(a-c), 45-49"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Aldehydes, Ketones and Carboxylic Acids",
+                    "mappedTo": "Aldehydes, Ketones and Carboxylic Acids",
+                    "questions": {
+                        "[A] Aldehydes and Ketones: Methods of Preparation": "EASY 1-5",
+                        "[A] Properties of Carbonyl Compounds": "EASY 1-42",
+                        "[A] Aldol and Cannizaro Reactions": "EASY 1-22",
+                        "[B] Esterification": "EASY 1-20",
+                        "[B] Carboxylic Acids and Their Derivatives": "EASY 1-13",
+                        "[B] Decarboxylation": "EASY 1-13",
+                        "One or More Correct": "INTERMEDIATE 1-26",
+                        "Comprehension Based Problems": "EASY 1(i-iii), 2(i-iii), 3(i-iii), 4(i-iii), 5(i-iii), 6(i-iii), 7(i-iii), 8(i-iv), 9(i-ii), 10(i-iv), 11(i-iii), 12(i-iii), 13(i-iii), 14(i-ii), 15(i-ii), 16(i-ii)",
+                        "Matching Type Problems": "EASY 1-4",
+                        "Multi Concept Subjective Problems": "INTERMEDIATE 1-13",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1-4, 5(a-z), 6(a-y), 7(i-xv)"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Organic Compounds Containing Nitrogen",
+                    "mappedTo": "Organic Compounds Containing Nitrogen",
+                    "questions": {
+                        "Single Correct": "EASY 1-49",
+                        "One or More Correct": "INTERMEDIATE 1-5",
+                        "Comprehension Based Problems": "EASY 1(i-iii), 2(i-iii), 3(i-v), 4(i-ii)",
+                        "Matching Type Problems": "EASY 1",
+                        "Multi Concept Subjective Problems": "INTERMEDIATE 1-2",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1, 2(i-viii), 3(a-z)"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Biomolecules",
+                    "mappedTo": "Biomolecules",
+                    "questions": {
+                        "Single Correct": "EASY 1-127",
+                        "One or More Correct": "INTERMEDIATE 1-7",
+                        "Comprehension Based Problems": "EASY 1(i-iii), 2(i-iv)",
+                        "Matching Type Problems": "EASY 1-3",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1-12, 13(i-vi)"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Polymers",
+                    "mappedTo": "Polymers",
+                    "questions": {
+                        "Single Correct": "EASY 1-51",
+                        "One or More Correct": "INTERMEDIATE 1-2",
+                        "Matching Type Problems": "EASY 1-5",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1-6"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Grignard Reaction",
+                    "mappedTo": "Reaction Mechanisms",
+                    "questions": {
+                        "Single Correct": "EASY 1-49",
+                        "Unified Conceptual Problems": "INTERMEDIATE 1(i-xiii), 2, 3(a-f), 4(i-ix), 5-6"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Practical Organic Chemistry",
+                    "mappedTo": "Practical Organic Chemistry",
+                    "questions": {
+                        "Single Correct": "EASY 1-37",
+                        "Miscellaneous Problems": "INTERMEDIATE 1-8"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Chemistry in Everyday Life",
+                    "mappedTo": "Chemistry in Everyday Life",
+                    "questions": {
+                        "Single Correct": "EASY 1-15",
+                        "One or More Correct": "INTERMEDIATE 1-3"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Chemistry",
+            "name": "PMS - Super Problems in Inorganic Chemistry",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "General Chemistry",
+                    "mappedTo": "Some Basic Concepts of Chemistry",
+                    "questions": {
+                        "Exercise 1": "EASY 1-63",
+                        "Exercise 2": "INTERMEDIATE 1-65"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Classification of Elements and Periodicity in Properties",
+                    "mappedTo": "Classification of Elements and Periodicity in Properties",
+                    "questions": {
+                        "Exercise 1": "EASY 1-291",
+                        "Exercise 2": "INTERMEDIATE 1-191"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Basic Chemical Bonding",
+                    "mappedTo": "Chemical Bonding and Molecular Structure",
+                    "questions": {
+                        "Exercise 1": "EASY 1-140",
+                        "Exercise 2": "INTERMEDIATE 1-142"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Advanced Chemical Bonding",
+                    "mappedTo": "Chemical Bonding and Molecular Structure",
+                    "questions": {
+                        "Exercise 1": "INTERMEDIATE 1-225",
+                        "Exercise 2": "INTERMEDIATE 1-186"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Coordination Compounds",
+                    "mappedTo": "Coordination Compounds",
+                    "questions": {
+                        "Exercise 1": "EASY 1-250",
+                        "Exercise 2": "INTERMEDIATE 1-102"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Types of Reactions",
+                    "mappedTo": "Redox Reactions and Electrochemistry",
+                    "questions": {
+                        "Exercise": "EASY 1-250"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Hydrogen and s-Block Elements",
+                    "mappedTo": "Hydrogen and s-Block Elements",
+                    "questions": {
+                        "Exercise 1": "EASY 1-178",
+                        "Exercise 2": "INTERMEDIATE 1-80"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "p-Block Elements",
+                    "mappedTo": "p-Block Elements",
+                    "questions": {
+                        "Exercise 1": "EASY 1-260",
+                        "Exercise 2": "INTERMEDIATE 1-126"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "d- and f-Block Elements",
+                    "mappedTo": "d- and f-Block Elements",
+                    "questions": {
+                        "Exercise 1": "EASY 1-104",
+                        "Exercise 2": "INTERMEDIATE 1-162"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Metallurgy",
+                    "mappedTo": "Isolation of Metals",
+                    "questions": {
+                        "Exercise 1": "EASY 1-230",
+                        "Exercise 2": "INTERMEDIATE 1-117"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Salt Analysis",
+                    "mappedTo": "Qualitative Chemistry",
+                    "questions": {
+                        "Exercise 1": "EASY 1-197",
+                        "Exercise 2": "INTERMEDIATE 1-67"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Cengage - Algebra",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Number System, Inequalities and Theory of Equations",
+                    "mappedTo": "Theory of Equations",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-22",
+                        "Objective Exercise": "EASY 1-100",
+                        "Multiple Correct": "EASY 1-31",
+                        "Reasoning Based": "EASY 1-22",
+                        "Linked Comprehension Based": "EASY 1-26",
+                        "Matrix Match": "EASY 1-5",
+                        "Integer Type": "EASY 1-34",
+                        "Subjective Archives": "EASY 1-26",
+                        "Objective Archives": "EASY 1-33",
+                        "Multiple Correct Archives": "EASY 1-3",
+                        "Reasoning Based Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Complex Numbers",
+                    "mappedTo": "Complex Numbers",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-20",
+                        "Objective Exercise": "EASY 1-89",
+                        "Multiple Correct": "EASY 1-36",
+                        "Reasoning Based": "EASY 1-14",
+                        "Linked Comprehension Based": "EASY 1-32",
+                        "Matrix Match": "EASY 1-6",
+                        "Integer Type": "EASY 1-18",
+                        "Subjective Archives": "EASY 1-23",
+                        "Objective Archives": "EASY 1-6",
+                        "True or False Archives": "EASY 1-4",
+                        "Single Correct Archives": "EASY 1-34",
+                        "Multiple Correct Archives": "EASY 1-3",
+                        "Comprehension Archives": "EASY 1-3",
+                        "Matrix Match Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Progression and Series",
+                    "mappedTo": "Sequences and Series",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-16",
+                        "Objective Exercise": "EASY 1-115",
+                        "Multiple Correct": "EASY 1-28",
+                        "Reasoning Based": "EASY 1-12",
+                        "Linked Comprehension Based": "EASY 1-33",
+                        "Matrix Match": "EASY 1-2",
+                        "Integer Type": "EASY 1-18",
+                        "Subjective Archives": "EASY 1-16",
+                        "Objective Archives": "EASY 1-6",
+                        "Single Correct Archives": "EASY 1-16",
+                        "Multiple Correct Archives": "EASY 1-6",
+                        "Comprehension Archives": "EASY 1-6",
+                        "Integer Type Archives": "EASY 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Inequalities Involving Means",
+                    "mappedTo": "Theory of Equations",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-8",
+                        "Objective Exercise": "EASY 1-20",
+                        "Multiple Correct": "EASY 1-4",
+                        "Linked Comprehension Based": "EASY 1-6",
+                        "Integer Type": "EASY 1-7",
+                        "Subjective Archives": "EASY 1",
+                        "True or False Archives": "EASY 1-2",
+                        "Single Correct Archives": "EASY 1-6",
+                        "Multiple Correct Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Permutations and Combinations",
+                    "mappedTo": "Permutations and Combinations",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-20",
+                        "Objective Exercise": "EASY 1-120",
+                        "Multiple Correct": "EASY 1-19",
+                        "Reasoning Based": "EASY 1-17",
+                        "Linked Comprehension Based": "EASY 1-18",
+                        "Matrix Match": "EASY 1-8",
+                        "Integer Type": "EASY 1-24",
+                        "Subjective Archives": "EASY 1-10",
+                        "Fill in the Blanks Archives": "EASY 1-4",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-14"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Binomial Theorem",
+                    "mappedTo": "Binomial Theorem",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-15",
+                        "Objective Exercise": "EASY 1-90",
+                        "Multiple Correct": "EASY 1-20",
+                        "Reasoning Based": "EASY 1-15",
+                        "Linked Comprehension Based": "EASY 1-21",
+                        "Matrix Match": "EASY 1-5",
+                        "Integer Type": "EASY 1-20",
+                        "Subjective Archives": "EASY 1-13",
+                        "Fill in the Blanks Archives": "EASY 1-4",
+                        "Single Correct Archives": "EASY 1-11"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Determinants",
+                    "mappedTo": "Matrices and Determinants",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-15",
+                        "Objective Exercise": "EASY 1-84",
+                        "Multiple Correct": "EASY 1-19",
+                        "Reasoning Based": "EASY 1-8",
+                        "Linked Comprehension Based": "EASY 1-27",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-15",
+                        "Subjective Archives": "EASY 1-14",
+                        "Fill in the Blanks Archives": "EASY 1-8",
+                        "True or False Archives": "EASY 1-2",
+                        "Single Correct Archives": "EASY 1-12",
+                        "Multiple Correct Archives": "EASY 1",
+                        "Matrix Match Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Matrices",
+                    "mappedTo": "Matrices and Determinants",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-12",
+                        "Objective Exercise": "EASY 1-82",
+                        "Multiple Correct": "EASY 1-27",
+                        "Reasoning Based": "EASY 1-14",
+                        "Linked Comprehension Based": "EASY 1-20",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-12",
+                        "Subjective Archives": "EASY 1-4",
+                        "Single Correct Archives": "EASY 1-6",
+                        "Multiple Correct Archives": "EASY 1",
+                        "Comprehension Archives": "EASY 1-12",
+                        "Integer Type Archives": "EASY 1-2"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Probability",
+                    "mappedTo": "Probability",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-18",
+                        "Objective Exercise": "EASY 1-130",
+                        "Multiple Correct": "EASY 1-24",
+                        "Reasoning Based": "EASY 1-15",
+                        "Linked Comprehension Based": "EASY 1-39",
+                        "Matrix Match": "EASY 1-8",
+                        "Integer Type": "EASY 1-15",
+                        "Subjective Archives": "EASY 1-33",
+                        "Fill in the Blanks Archives": "EASY 1-10",
+                        "True or False Archives": "EASY 1-2",
+                        "Single Correct Archives": "EASY 1-23",
+                        "Multiple Correct Archives": "EASY 1-16",
+                        "Comprehension Archives": "EASY 1-8",
+                        "Reasoning Based Archives": "EASY 1-2"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Cengage - Calculus",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Functions",
+                    "mappedTo": "Functions",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-20",
+                        "Objective Exercise": "EASY 1-123",
+                        "Multiple Correct": "EASY 1-23",
+                        "Reasoning Based": "EASY 1-20",
+                        "Linked Comprehension Based": "EASY 1-30",
+                        "Matrix Match": "EASY 1-9",
+                        "Integer Type": "EASY 1-30",
+                        "Subjective Archives": "EASY 1-7",
+                        "Fill in the Blanks Archives": "EASY 1-8",
+                        "True or False Archives": "EASY 1-3",
+                        "Single Correct Archives": "EASY 1-25",
+                        "Multiple Correct Archives": "EASY 1-5",
+                        "Matrix Match Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Limits",
+                    "mappedTo": "Limits and Continuity",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-27",
+                        "Objective Exercise": "EASY 1-80",
+                        "Multiple Correct": "EASY 1-14",
+                        "Reasoning Based": "EASY 1-13",
+                        "Linked Comprehension Based": "EASY 1-12",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-20",
+                        "Subjective Archives": "EASY 1-5",
+                        "Fill in the Blanks Archives": "EASY 1-7",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-13",
+                        "Multiple Correct Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Continuity and Differentiability",
+                    "mappedTo": "Limits and Continuity",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-19",
+                        "Objective Exercise": "EASY 1-81",
+                        "Multiple Correct": "EASY 1-27",
+                        "Reasoning Based": "EASY 1-26",
+                        "Linked Comprehension Based": "EASY 1-15",
+                        "Matrix Match": "EASY 1-5",
+                        "Integer Type": "EASY 1-14",
+                        "Subjective Archives": "EASY 1-20",
+                        "Fill in the Blanks Archives": "EASY 1-6",
+                        "Single Correct Archives": "EASY 1-11",
+                        "Multiple Correct Archives": "EASY 1-14",
+                        "Matrix Match Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Methods of Differentiation",
+                    "mappedTo": "Differentiation",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-20",
+                        "Objective Exercise": "EASY 1-83",
+                        "Multiple Correct": "EASY 1-13",
+                        "Reasoning Based": "EASY 1-7",
+                        "Linked Comprehension Based": "EASY 1-21",
+                        "Matrix Match": "EASY 1-4",
+                        "Integer Type": "EASY 1-18",
+                        "Subjective Archives": "EASY 1-10",
+                        "Fill in the Blanks Archives": "EASY 1-9",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-11",
+                        "Reasoning Based Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Applications of Derivatives: Tangents and Normals, Rate Measure",
+                    "mappedTo": "Applications of Derivatives",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-18",
+                        "Objective Exercise": "EASY 1-55",
+                        "Multiple Correct": "EASY 1-14",
+                        "Reasoning Based": "EASY 1-10",
+                        "Linked Comprehension Based": "EASY 1-8",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-12",
+                        "Subjective Archives": "EASY 1-10",
+                        "Fill in the Blanks Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-10",
+                        "Multiple Correct Archives": "EASY 1-2",
+                        "Comprehension Archives": "EASY 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Monotonicity and Maxima-Minima of Functions",
+                    "mappedTo": "Applications of Derivatives",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-21",
+                        "Objective Exercise": "EASY 1-96",
+                        "Multiple Correct": "EASY 1-34",
+                        "Reasoning Based": "EASY 1-15",
+                        "Linked Comprehension Based": "EASY 1-45",
+                        "Matrix Match": "EASY 1-9",
+                        "Integer Type": "EASY 1-16",
+                        "Subjective Archives": "EASY 1-28",
+                        "Fill in the Blanks Archives": "EASY 1-5",
+                        "True or False Archives": "EASY 1-2",
+                        "Single Correct Archives": "EASY 1-16",
+                        "Multiple Correct Archives": "EASY 1-10",
+                        "Matrix Match Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Indefinite Integration",
+                    "mappedTo": "Integral Calculus",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-13",
+                        "Objective Exercise": "EASY 1-71",
+                        "Multiple Correct": "EASY 1-15",
+                        "Reasoning Based": "EASY 1-6",
+                        "Linked Comprehension Based": "EASY 1-9",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-8",
+                        "Subjective Archives": "EASY 1-17",
+                        "Fill in the Blanks Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-2"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Definite Integration",
+                    "mappedTo": "Integral Calculus",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-19",
+                        "Objective Exercise": "EASY 1-118",
+                        "Multiple Correct": "EASY 1-21",
+                        "Reasoning Based": "EASY 1-17",
+                        "Linked Comprehension Based": "EASY 1-20",
+                        "Matrix Match": "EASY 1-4",
+                        "Integer Type": "EASY 1-24",
+                        "Subjective Archives": "EASY 1-28",
+                        "Fill in the Blanks Archives": "EASY 1-12",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-29",
+                        "Multiple Correct Archives": "EASY 1-6",
+                        "Matrix Match Archives": "EASY 1",
+                        "Comprehension Archives": "EASY 1-3",
+                        "Integer Type Archives": "EASY 1-2"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Area",
+                    "mappedTo": "Applications of Integrals",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-8",
+                        "Objective Exercise": "EASY 1-40",
+                        "Multiple Correct": "EASY 1-6",
+                        "Reasoning Based": "EASY 1-7",
+                        "Linked Comprehension Based": "EASY 1-19",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-16",
+                        "Subjective Archives": "EASY 1-23",
+                        "Single Correct Archives": "EASY 1-6",
+                        "Multiple Correct Archives": "EASY 1-2"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Differential Equations",
+                    "mappedTo": "Differential Equations",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-14",
+                        "Objective Exercise": "EASY 1-88",
+                        "Multiple Correct": "EASY 1-15",
+                        "Reasoning Based": "EASY 1-5",
+                        "Linked Comprehension Based": "EASY 1-15",
+                        "Matrix Match": "EASY 1-2",
+                        "Integer Type": "EASY 1-11",
+                        "Subjective Archives": "EASY 1-13",
+                        "Fill in the Blanks Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-7",
+                        "Multiple Correct Archives": "EASY 1-3",
+                        "Integer Type Archives": "EASY 1-3"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Cengage - Geometry",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Straight Lines",
+                    "mappedTo": "Straight Lines",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-28",
+                        "Objective Exercise": "EASY 1-147",
+                        "Multiple Correct": "EASY 1-43",
+                        "Reasoning Based": "EASY 1-32",
+                        "Linked Comprehension Based": "EASY 1-30",
+                        "Matrix Match": "EASY 1-10",
+                        "Integer Type": "EASY 1-18",
+                        "Subjective Archives": "EASY 1-26",
+                        "Fill in the Blanks Archives": "EASY 1-6",
+                        "True or False Archives": "EASY 1-2",
+                        "Single Correct Archives": "EASY 1-23",
+                        "Multiple Correct Archives": "EASY 1-6",
+                        "Assertion and Reasoning Archives": "EASY 1",
+                        "Matrix Match Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Circle",
+                    "mappedTo": "Circles",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-29",
+                        "Objective Exercise": "EASY 1-119",
+                        "Multiple Correct": "EASY 1-26",
+                        "Reasoning Based": "EASY 1-24",
+                        "Linked Comprehension Based": "EASY 1-30",
+                        "Matrix Match": "EASY 1-6",
+                        "Integer Type": "EASY 1-17",
+                        "Subjective Archives": "EASY 1-25",
+                        "Fill in the Blanks Archives": "EASY 1-15",
+                        "True or False Archives": "EASY 1-2",
+                        "Single Correct Archives": "EASY 1-21",
+                        "Multiple Correct Archives": "EASY 1-2",
+                        "Comprehension Archives": "EASY 1-6",
+                        "Assertion and Reasoning Archives": "EASY 1-2",
+                        "Matrix Match Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Parabola",
+                    "mappedTo": "Conic Sections",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-18",
+                        "Objective Exercise": "EASY 1-114",
+                        "Multiple Correct": "EASY 1-13",
+                        "Reasoning Based": "EASY 1-20",
+                        "Linked Comprehension Based": "EASY 1-30",
+                        "Matrix Match": "EASY 1-4",
+                        "Integer Type": "EASY 1-16",
+                        "Subjective Archives": "EASY 1-12",
+                        "Fill in the Blanks Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-13",
+                        "Multiple Correct Archives": "EASY 1-5",
+                        "Matrix Match Archives": "EASY 1",
+                        "Comprehension Archives": "EASY 1-3",
+                        "Assertion and Reasoning Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Ellipse",
+                    "mappedTo": "Conic Sections",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-15",
+                        "Objective Exercise": "EASY 1-60",
+                        "Multiple Correct": "EASY 1-17",
+                        "Reasoning Based": "EASY 1-17",
+                        "Linked Comprehension Based": "EASY 1-27",
+                        "Matrix Match": "EASY 1-6",
+                        "Integer Type": "EASY 1-12",
+                        "Subjective Archives": "EASY 1-8",
+                        "Fill in the Blanks Archives": "EASY 1",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-9",
+                        "Multiple Correct Archives": "EASY 1-3",
+                        "Comprehension Archives": "EASY 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Hyperbola",
+                    "mappedTo": "Conic Sections",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-11",
+                        "Objective Exercise": "EASY 1-72",
+                        "Multiple Correct": "EASY 1-17",
+                        "Reasoning Based": "EASY 1-11",
+                        "Linked Comprehension Based": "EASY 1-18",
+                        "Matrix Match": "EASY 1-5",
+                        "Integer Type": "EASY 1-15",
+                        "Subjective Archives": "EASY 1",
+                        "Fill in the Blanks Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-12",
+                        "Multiple Correct Archives": "EASY 1-3",
+                        "Comprehension Archives": "EASY 1-3",
+                        "Matrix Match Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Cengage - Trigonometry",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Logarithm and its Applications",
+                    "mappedTo": "Logarithms",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-17",
+                        "Objective Exercise": "EASY 1-45",
+                        "Multiple Correct": "EASY 1-11",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-13"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Trigonometric Ratios and Identities",
+                    "mappedTo": "Trigonometry",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-17",
+                        "Objective Exercise": "EASY 1-124",
+                        "Multiple Correct": "EASY 1-19",
+                        "Reasoning Based": "EASY 1-20",
+                        "Linked Comprehension Based": "EASY 1-15",
+                        "Matrix Match": "EASY 1-9",
+                        "Integer Type": "EASY 1-23",
+                        "Subjective Archives": "EASY 1-13",
+                        "Fill in the Blanks Archives": "EASY 1-6",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-15",
+                        "Multiple Correct Archives": "EASY 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Trigonometric Equations",
+                    "mappedTo": "Trigonometry",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-11",
+                        "Objective Exercise": "EASY 1-85",
+                        "Multiple Correct": "EASY 1-20",
+                        "Reasoning Based": "EASY 1-10",
+                        "Linked Comprehension Based": "EASY 1-15",
+                        "Matrix Match": "EASY 1-3",
+                        "Integer Type": "EASY 1-12",
+                        "Subjective Archives": "EASY 1-6",
+                        "Fill in the Blanks Archives": "EASY 1-4",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-11",
+                        "Multiple Correct Archives": "EASY 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Inverse Trigonometric Functions",
+                    "mappedTo": "Inverse Trigonometry",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-15",
+                        "Objective Exercise": "EASY 1-94",
+                        "Multiple Correct": "EASY 1-23",
+                        "Reasoning Based": "EASY 1-9",
+                        "Linked Comprehension Based": "EASY 1-12",
+                        "Matrix Match": "EASY 1-6",
+                        "Integer Type": "EASY 1-14",
+                        "Subjective Archives": "EASY 1-2",
+                        "Fill in the Blanks Archives": "EASY 1-3",
+                        "Matrix Match Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Solutions and Properties of Triangles",
+                    "mappedTo": "Trigonometry",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-15",
+                        "Objective Exercise": "EASY 1-81",
+                        "Multiple Correct": "EASY 1-18",
+                        "Reasoning Based": "EASY 1-14",
+                        "Linked Comprehension Based": "EASY 1-21",
+                        "Matrix Match": "EASY 1-5",
+                        "Integer Type": "EASY 1-18",
+                        "Subjective Archives": "EASY 1-17",
+                        "Fill in the Blanks Archives": "EASY 1-11",
+                        "Single Correct Archives": "EASY 1-13",
+                        "Multiple Correct Archives": "EASY 1-7"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Cengage - Vectors and 3D Algebra",
+            "availability": "digital",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Introduction to Vectors",
+                    "mappedTo": "Vector Algebra",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-14",
+                        "Objective Exercise": "EASY 1-34",
+                        "Multiple Correct": "EASY 1-13",
+                        "Reasoning Based": "EASY 1-11",
+                        "Linked Comprehension Based": "EASY 1-11",
+                        "Matrix Match": "EASY 1-2",
+                        "Integer Type": "EASY 1-6",
+                        "Subjective Archives": "EASY 1-9",
+                        "Fill in the Blanks Archives": "EASY 1-2",
+                        "True or False Archives": "EASY 1",
+                        "Single Correct Archives": "EASY 1-6",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Different Products of Vectors and Their Applications",
+                    "mappedTo": "Vector Algebra",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-15",
+                        "Objective Exercise": "EASY 1-95",
+                        "Multiple Correct": "EASY 1-39",
+                        "Reasoning Based": "EASY 1-8",
+                        "Linked Comprehension Based": "EASY 1-27",
+                        "Matrix Match": "EASY 1-7",
+                        "Integer Type": "EASY 1-13",
+                        "Subjective Archives": "EASY 1-19",
+                        "Fill in the Blanks Archives": "EASY 1-14",
+                        "True or False Archives": "EASY 1-3",
+                        "Single Correct Archives": "EASY 1-28",
+                        "Multiple Correct Archives": "EASY 1-9",
+                        "Matrix Match Archives": "EASY 1",
+                        "Integer Type Archives": "EASY 1-3"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Three-Dimensional Geometry",
+                    "mappedTo": "Three Dimensional Geometry",
+                    "questions": {
+                        "Subjective Exercise": "EASY 1-17",
+                        "Objective Exercise": "EASY 1-86",
+                        "Multiple Correct": "EASY 1-17",
+                        "Reasoning Based": "EASY 1-10",
+                        "Linked Comprehension Based": "EASY 1-12",
+                        "Matrix Match": "EASY 1-5",
+                        "Integer Type": "EASY 1-10",
+                        "Subjective Archives": "EASY 1-5",
+                        "Single Correct Archives": "EASY 1-9",
+                        "Multiple Correct Archives": "EASY 1-2",
+                        "Reasoning Based Archives": "EASY 1-2",
+                        "Linked Comprehension Based Archives": "EASY 1-3",
+                        "Matrix Match Archives": "EASY 1-2",
+                        "Integer Type Archives": "EASY 1"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Unacademy Mathematics 11.1",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Fundamentals of Mathematics",
+                    "mappedTo": "Theory of Equations",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-41",
+                        "Objective Exercise II": "EASY 1-20",
+                        "Subjective Exercise I": "INTERMEDIATE 1-20",
+                        "Subjective Exercise II": "INTERMEDIATE 1-19",
+                        "JEE Mains": "INTERMEDIATE 1-13",
+                        "JEE Advanced": "HARD 1-15"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Logarithms",
+                    "mappedTo": "Logarithms",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-28",
+                        "Objective Exercise II": "EASY 1-13",
+                        "Subjective Exercise I": "INTERMEDIATE 1-20",
+                        "Subjective Exercise II": "INTERMEDIATE 1-12",
+                        "JEE Mains": "INTERMEDIATE 1-7",
+                        "JEE Advanced": "HARD 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Quadratic Equations",
+                    "mappedTo": "Theory of Equations",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-35",
+                        "Objective Exercise II": "EASY 1-21",
+                        "Subjective Exercise I": "INTERMEDIATE 1-41",
+                        "Subjective Exercise II": "INTERMEDIATE 1-19",
+                        "JEE Mains": "INTERMEDIATE 1-33",
+                        "JEE Advanced": "HARD 1-12"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Sequences and Series",
+                    "mappedTo": "Sequences and Series",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-36",
+                        "Objective Exercise II": "EASY 1-28",
+                        "Subjective Exercise I": "INTERMEDIATE 1-35",
+                        "Subjective Exercise II": "INTERMEDIATE 1-17",
+                        "JEE Mains": "INTERMEDIATE 1-30",
+                        "JEE Advanced": "HARD 1-13"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Unacademy Mathematics 11.2",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Compound Angles",
+                    "mappedTo": "Trigonometry",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-42",
+                        "Objective Exercise II": "EASY 1-23",
+                        "Subjective Exercise I": "INTERMEDIATE 1-22",
+                        "Subjective Exercise II": "INTERMEDIATE 1-30",
+                        "JEE Mains": "INTERMEDIATE 1-17",
+                        "JEE Advanced": "HARD 1-7"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Trigonometric Equations",
+                    "mappedTo": "Trigonometry",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-21",
+                        "Objective Exercise II": "EASY 1-22",
+                        "Subjective Exercise I": "INTERMEDIATE 1-12",
+                        "Subjective Exercise II": "INTERMEDIATE 1-9",
+                        "JEE Mains": "INTERMEDIATE 1-21",
+                        "JEE Advanced": "HARD 1-7"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Points and Straight Lines",
+                    "mappedTo": "Straight Lines",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-39",
+                        "Objective Exercise II": "EASY 1-22",
+                        "Subjective Exercise I": "INTERMEDIATE 1-21",
+                        "Subjective Exercise II": "INTERMEDIATE 1-9",
+                        "JEE Mains": "INTERMEDIATE 1-25",
+                        "JEE Advanced": "HARD 1-10"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Circles",
+                    "mappedTo": "Circles",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-36",
+                        "Objective Exercise II": "EASY 1-17",
+                        "Subjective Exercise I": "INTERMEDIATE 1-36",
+                        "Subjective Exercise II": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-32",
+                        "JEE Advanced": "HARD 1-18"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Unacademy Mathematics 11.3",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Binomial Theorem",
+                    "mappedTo": "Binomial Theorem",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-23",
+                        "Objective Exercise II": "EASY 1-14",
+                        "Subjective Exercise I": "INTERMEDIATE 1-18",
+                        "Subjective Exercise II": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-54",
+                        "JEE Advanced": "HARD 1-8"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Permutations and Combinations",
+                    "mappedTo": "Permutations and Combinations",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-32",
+                        "Objective Exercise II": "EASY 1-20",
+                        "Subjective Exercise I": "INTERMEDIATE 1-30",
+                        "Subjective Exercise II": "INTERMEDIATE 1-20",
+                        "JEE Mains": "INTERMEDIATE 1-26",
+                        "JEE Advanced": "HARD 1-12"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Statistics",
+                    "mappedTo": "Statistics",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-38",
+                        "Objective Exercise II": "EASY 1-41",
+                        "Subjective Exercise I": "INTERMEDIATE 1-19",
+                        "Subjective Exercise II": "INTERMEDIATE 1-19",
+                        "JEE Mains": "INTERMEDIATE 1-30",
+                        "JEE Advanced": "HARD 1"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Unacademy Mathematics 11.4",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Conic Sections",
+                    "mappedTo": "Conic Sections",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-102",
+                        "Objective Exercise II": "EASY 1-63",
+                        "Subjective Exercise I": "INTERMEDIATE 1-69",
+                        "Subjective Exercise II": "INTERMEDIATE 1-38",
+                        "JEE Mains": "INTERMEDIATE 1-50",
+                        "JEE Advanced": "HARD 1-29"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Complex Number",
+                    "mappedTo": "Complex Numbers",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-29",
+                        "Objective Exercise II": "EASY 1-25",
+                        "Subjective Exercise I": "INTERMEDIATE 1-20",
+                        "Subjective Exercise II": "INTERMEDIATE 1-17",
+                        "JEE Mains": "INTERMEDIATE 1-42",
+                        "JEE Advanced": "HARD 1-16"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Unacademy Mathematics 12.3",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Indefinite Integration",
+                    "mappedTo": "Integral Calculus",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-40",
+                        "Objective Exercise II": "EASY 1-20",
+                        "Subjective Exercise I": "INTERMEDIATE 1-23",
+                        "Subjective Exercise II": "INTERMEDIATE 1-16",
+                        "JEE Mains": "INTERMEDIATE 1-30",
+                        "JEE Advanced": "HARD 1-5"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Definite Integration",
+                    "mappedTo": "Integral Calculus",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-26",
+                        "Objective Exercise II": "EASY 1-23",
+                        "Subjective Exercise I": "INTERMEDIATE 1-22",
+                        "Subjective Exercise II": "INTERMEDIATE 1-17",
+                        "JEE Mains": "INTERMEDIATE 1-28",
+                        "JEE Advanced": "HARD 1-34"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Area Under The Curve",
+                    "mappedTo": "Applications of Integrals",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-16",
+                        "Objective Exercise II": "EASY 1-13",
+                        "Subjective Exercise I": "INTERMEDIATE 1-10",
+                        "Subjective Exercise II": "INTERMEDIATE 1-10",
+                        "JEE Mains": "INTERMEDIATE 1-30",
+                        "JEE Advanced": "HARD 1-8"
+                    }
+                },
+                {
+                    "type": "mappedChapter",
+                    "name": "Differential Equations",
+                    "mappedTo": "Differential Equations",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-19",
+                        "Objective Exercise II": "EASY 1-12",
+                        "Subjective Exercise I": "INTERMEDIATE 1-24",
+                        "Subjective Exercise II": "INTERMEDIATE 1-22",
+                        "JEE Mains": "INTERMEDIATE 1-30",
+                        "JEE Advanced": "HARD 1-15"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "book",
+            "subject": "Mathematics",
+            "name": "Unacademy Mathematics 12.4",
+            "availability": "physical",
+            "chapters": [
+                {
+                    "type": "mappedChapter",
+                    "name": "Probability",
+                    "mappedTo": "Probability",
+                    "questions": {
+                        "Objective Exercise I": "EASY 1-25",
+                        "Objective Exercise II": "EASY 1-15",
+                        "Subjective Exercise I": "INTERMEDIATE 1-15",
+                        "Subjective Exercise II": "INTERMEDIATE 1-12",
+                        "JEE Mains": "INTERMEDIATE 1-27",
+                        "JEE Advanced": "HARD 1-29"
+                    }
+                }
+            ]
+        }
+    ],
+    "realChapters": [
+        {
+            "type": "realChapter",
+            "name": "Units, Measurements and Errors",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Kinematics",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Laws of Motion",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Work, Energy and Power",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Rotational Motion",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Gravitation",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Mechanical Properties of Solids",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Mechanical Properties of Fluids",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Thermal Physics",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Kinetic Theory of Gases",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Oscillations",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Waves",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Electrostatics",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Current Electricity",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Magnetism and Moving Charges",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Electromagnetic Induction and Alternating Currents",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Ray Optics",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Wave Optics and Electromagnetic Waves",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Dual Nature of Matter and Radiation",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Atoms and Nuclei",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Electronic Devices",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Experimental Skills",
+            "subject": "Physics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Some Basic Concepts of Chemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Atomic Structure",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Chemical Bonding and Molecular Structure",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "States of Matter: Gases and Liquids",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Solid State",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Chemical Thermodynamics",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Solutions and Colligative Properties",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Equilibrium (Chemical and Ionic)",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Redox Reactions and Electrochemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Chemical Kinetics",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Surface Chemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Classification of Elements and Periodicity in Properties",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Hydrogen and s-Block Elements",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "p-Block Elements",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "d- and f-Block Elements",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Coordination Compounds",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Isolation of Metals",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "General Organic Chemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Reaction Mechanisms",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Hydrocarbons",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Halogen Compounds",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Alcohols, Phenols and Ethers",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Aldehydes, Ketones and Carboxylic Acids",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Organic Compounds Containing Nitrogen",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Biomolecules",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Polymers",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Chemistry in Everyday Life",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Environmental Chemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Practical Organic Chemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Qualitative Chemistry",
+            "subject": "Chemistry"
+        },
+        {
+            "type": "realChapter",
+            "name": "Theory of Equations",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Logarithms",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Functions",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Complex Numbers",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Matrices and Determinants",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Permutations and Combinations",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Binomial Theorem",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Sequences and Series",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Trigonometry",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Inverse Trigonometry",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Limits and Continuity",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Differentiation",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Applications of Derivatives",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Integral Calculus",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Applications of Integrals",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Differential Equations",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Straight Lines",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Circles",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Conic Sections",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Vector Algebra",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Three Dimensional Geometry",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Probability",
+            "subject": "Mathematics"
+        },
+        {
+            "type": "realChapter",
+            "name": "Statistics",
+            "subject": "Mathematics"
+        }
+    ]
+}
