@@ -1,0 +1,128 @@
+{
+  "version": 6,
+  "savedAt": "2026-05-03T02:31:21.752Z",
+  "snapshot": {
+    "status": "stopped",
+    "value": {
+      "balance": "IDLE",
+      "health": "NOMINAL"
+    },
+    "historyValue": {},
+    "context": {
+      "timeByCategory": {
+        "theory": 0,
+        "practice": 0,
+        "flashcards": 1776,
+        "maintenance": 0
+      },
+      "practiceTimeByType": {
+        "concept_build": 0,
+        "isolated_sprint": 0,
+        "error_test": 0,
+        "interleaved": 0
+      },
+      "maintenanceTimeByType": {
+        "error_review": 0,
+        "general": 0
+      },
+      "dailyLog": [],
+      "dailyState": {
+        "date": "2026-05-03",
+        "snoozedToday": [
+          "flashcards"
+        ],
+        "snoozedSubTypesToday": [],
+        "todayMsByCategory": {
+          "theory": 0,
+          "practice": 0,
+          "flashcards": 1776,
+          "maintenance": 0
+        },
+        "todayPracticeTimeByType": {
+          "concept_build": 0,
+          "isolated_sprint": 0,
+          "error_test": 0,
+          "interleaved": 0
+        },
+        "todayMaintenanceTimeByType": {
+          "error_review": 0,
+          "general": 0
+        }
+      },
+      "currentSession": {
+        "category": null,
+        "activityDetail": null,
+        "terminationCondition": null,
+        "timeCeiling": null,
+        "pid": null,
+        "activelyWorking": false,
+        "workStartedAt": null,
+        "accumulatedMs": 0,
+        "lastCheckpointAt": null
+      },
+      "productiveStreak": 0,
+      "effectiveStreak": 0,
+      "lastProductiveDayDate": null,
+      "healthModifier": "normal",
+      "lastSessionWasPractice": false
+    },
+    "children": {}
+  },
+  "eventLog": [
+    {
+      "timestamp": "2026-05-03T02:30:01.277Z",
+      "event": {
+        "type": "DAY_TICK"
+      }
+    },
+    {
+      "timestamp": "2026-05-03T02:30:32.392Z",
+      "event": {
+        "type": "SESSION_START",
+        "activity": {
+          "category": "flashcards",
+          "detail": "Anki — do your flashcards for today.",
+          "terminationCondition": {
+            "type": "quota",
+            "signal": "FLASHCARDS_EXHAUSTED"
+          },
+          "timeCeiling": 180,
+          "healthModifier": "normal",
+          "selectionReason": ""
+        }
+      }
+    },
+    {
+      "timestamp": "2026-05-03T02:30:34.877Z",
+      "event": {
+        "type": "CHECKPOINT",
+        "accumulatedMs": 1776
+      }
+    },
+    {
+      "timestamp": "2026-05-03T02:30:34.886Z",
+      "event": {
+        "type": "FLASHCARDS_EXHAUSTED"
+      }
+    },
+    {
+      "timestamp": "2026-05-03T02:30:34.903Z",
+      "event": {
+        "type": "SNOOZE_CATEGORY",
+        "category": "flashcards"
+      }
+    },
+    {
+      "timestamp": "2026-05-03T02:30:36.460Z",
+      "event": {
+        "type": "DAY_TICK"
+      }
+    },
+    {
+      "timestamp": "2026-05-03T02:31:21.752Z",
+      "event": {
+        "type": "DAY_TICK"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "category": "theory",
+  "detail": "Theory — work through one chapter. You decide which.",
+  "terminationCondition": {
+    "type": "unit",
+    "signal": "CHAPTER_COMPLETED"
+  },
+  "timeCeiling": 180,
+  "healthModifier": "normal",
+  "selectionReason": ""
+}
