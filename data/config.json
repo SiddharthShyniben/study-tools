@@ -1,0 +1,30 @@
+{
+  "phase": "theory-heavy",
+  "productiveDayMinHours": 7,
+  "timeCeilingHours": 3,
+  "declarativeLogCapHours": 4,
+  "deficitRelativeThreshold": 0.7,
+  "streakRestDayAfter": 6,
+  "dayStartHour": 3,
+  "sleepHour": 21,
+  "ratioWindowDays": 14,
+  "targetRatios": {
+    "theory": 50,
+    "practice": 30,
+    "flashcards": 0,
+    "maintenance": 20
+  },
+  "practiceSubRatios": {
+    "concept_build": 18,
+    "isolated_sprint": 36,
+    "error_test": 18,
+    "interleaved": 28
+  },
+  "maintenanceSubRatios": {
+    "error_review": 33,
+    "general": 67
+  },
+  "errorReviewBiasAfterPractice": 25,
+  "fatiguedDayMinHours": 5,
+  "outDayMinHours": 3
+}

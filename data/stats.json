@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "date": "2026-05-01",
+      "healthStatus": "nominal",
+      "sessions": [
+        {
+          "category": "flashcards",
+          "startedAt": 1777593532762,
+          "durationMs": 1247795,
+          "completionType": "done_today"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777603877440,
+          "durationMs": 1513320,
+          "completionType": "done_now"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777610843127,
+          "durationMs": 0,
+          "completionType": "abandoned"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777610845371,
+          "durationMs": 0,
+          "completionType": "abandoned"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777610847354,
+          "durationMs": 0,
+          "completionType": "abandoned"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777611879901,
+          "durationMs": 12501,
+          "completionType": "done_today",
+          "practiceSubType": "concept_build"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777611900955,
+          "durationMs": 1252,
+          "completionType": "done_now",
+          "maintenanceSubType": "error_review"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777611910986,
+          "durationMs": 1542162,
+          "completionType": "done_now",
+          "maintenanceSubType": "general"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777615660938,
+          "durationMs": 2946738,
+          "completionType": "done_now",
+          "practiceSubType": "isolated_sprint"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777618616172,
+          "durationMs": 0,
+          "completionType": "abandoned"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777619023558,
+          "durationMs": 1433051,
+          "completionType": "done_now"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777625771584,
+          "durationMs": 607078,
+          "completionType": "done_now"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777627021499,
+          "durationMs": 0,
+          "completionType": "abandoned"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777627031410,
+          "durationMs": 2596988,
+          "completionType": "done_now"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777635551322,
+          "durationMs": 352203,
+          "completionType": "done_now",
+          "practiceSubType": "error_test"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777636320082,
+          "durationMs": 1862847,
+          "completionType": "done_now",
+          "practiceSubType": "error_test"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777638199280,
+          "durationMs": 1796228,
+          "completionType": "done_now",
+          "maintenanceSubType": "error_review"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777641345491,
+          "durationMs": 786748,
+          "completionType": "done_now"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777643187352,
+          "durationMs": 1833494,
+          "completionType": "done_now"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777645038352,
+          "durationMs": 0,
+          "completionType": "abandoned"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777649621931,
+          "durationMs": 1308183,
+          "completionType": "done_now",
+          "maintenanceSubType": "error_review"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777650936664,
+          "durationMs": 738311,
+          "completionType": "done_today"
+        }
+      ],
+      "declarativeSessions": [
+        {
+          "category": "maintenance",
+          "durationMs": 180000
+        },
+        {
+          "category": "theory",
+          "durationMs": 600000
+        },
+        {
+          "category": "theory",
+          "durationMs": 300000
+        },
+        {
+          "category": "practice",
+          "durationMs": 3600000
+        }
+      ],
+      "snoozeCounts": {
+        "theory": 1,
+        "practice": 1,
+        "flashcards": 1,
+        "maintenance": 0
+      }
+    },
+    {
+      "date": "2026-05-02",
+      "healthStatus": "out",
+      "sessions": [
+        {
+          "category": "flashcards",
+          "startedAt": 1777676967155,
+          "durationMs": 2943179,
+          "completionType": "done_today"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777679935222,
+          "durationMs": 499046,
+          "completionType": "done_now"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777681042185,
+          "durationMs": 1439915,
+          "completionType": "done_now"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777684268908,
+          "durationMs": 914943,
+          "completionType": "done_now"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777687576437,
+          "durationMs": 1937729,
+          "completionType": "done_now",
+          "practiceSubType": "interleaved"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777693329426,
+          "durationMs": 591785,
+          "completionType": "done_now",
+          "maintenanceSubType": "error_review"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777720925498,
+          "durationMs": 2722817,
+          "completionType": "done_now",
+          "maintenanceSubType": "general"
+        },
+        {
+          "category": "practice",
+          "startedAt": 1777723698939,
+          "durationMs": 2609086,
+          "completionType": "done_now",
+          "practiceSubType": "concept_build"
+        },
+        {
+          "category": "maintenance",
+          "startedAt": 1777728058229,
+          "durationMs": 909405,
+          "completionType": "done_now",
+          "maintenanceSubType": "error_review"
+        }
+      ],
+      "declarativeSessions": [
+        {
+          "category": "theory",
+          "durationMs": 600000
+        },
+        {
+          "category": "maintenance",
+          "durationMs": 600000,
+          "maintenanceSubType": "general"
+        }
+      ],
+      "snoozeCounts": {
+        "theory": 0,
+        "practice": 0,
+        "flashcards": 1,
+        "maintenance": 0
+      }
+    },
+    {
+      "date": "2026-05-03",
+      "healthStatus": "nominal",
+      "sessions": [
+        {
+          "category": "flashcards",
+          "startedAt": 1777764034802,
+          "durationMs": 1998963,
+          "completionType": "done_now"
+        },
+        {
+          "category": "flashcards",
+          "startedAt": 1777766533064,
+          "durationMs": 2488367,
+          "completionType": "done_today"
+        },
+        {
+          "category": "theory",
+          "startedAt": 1777769775950,
+          "durationMs": 437501,
+          "completionType": "done_now"
+        }
+      ],
+      "declarativeSessions": [],
+      "snoozeCounts": {
+        "theory": 0,
+        "practice": 0,
+        "flashcards": 1,
+        "maintenance": 0
+      }
+    }
+  ]
+}
