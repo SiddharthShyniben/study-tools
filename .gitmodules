@@ -1,6 +1,0 @@
-[submodule "questions"]
-	path = questions
-	url = https://github.com/SiddharthShyniben/question-maker
-[submodule "state-machine"]
-	path = state-machine
-	url = https://github.com/SiddharthShyniben/xstate
